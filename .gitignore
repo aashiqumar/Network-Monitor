@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# RPM Build Artifacts
+rpmbuild/
+network-monitor-*/
+*.rpm
+*.tar.gz
+
+# IDEs
+.vscode/
+.idea/
